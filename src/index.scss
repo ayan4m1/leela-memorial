@@ -1,3 +1,14 @@
+// Bootstrap's default list plus "%", which must come first. Sass emits fractional
+// colors as rgb(53.6%, ...), and an unescaped "%" makes the SVG data URIs invalid.
+$escaped-characters: (
+  ('%', '%25'),
+  ('<', '%3c'),
+  ('>', '%3e'),
+  ('#', '%23'),
+  ('(', '%28'),
+  (')', '%29')
+);
+
 // Imported styles
 @import '~bootswatch/dist/slate/variables';
 @import '~bootstrap/scss/bootstrap';
