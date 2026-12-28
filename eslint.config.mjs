@@ -12,6 +12,7 @@ export default [
   importConfigs.react,
   reactHooksPlugin.configs.flat['recommended'],
   reactPlugin.configs.flat['recommended'],
+  reactPlugin.configs.flat['jsx-runtime'],
   {
     languageOptions: {
       globals: globals.browser,
@@ -22,12 +23,6 @@ export default [
           presets: [['babel-preset-gatsby', { reactRuntime: 'automatic' }]]
         }
       }
-    },
-    rules: {
-      ...reactPlugin.configs.recommended.rules,
-      ...reactHooksPlugin.configs.recommended.rules,
-      'react/jsx-uses-react': 0,
-      'react/react-in-jsx-scope': 0
     },
     settings: {
       react: {
